@@ -1,0 +1,22 @@
+[
+    {
+        "nome": "João",
+        "endereco": "Rua Cicrano",
+        "jogo_alugado": ""
+    },
+    {
+        "nome": "Gabriel",
+        "endereco": "Rua Beltrano",
+        "jogo_alugado": ""
+    },
+    {
+        "nome": "Amanda",
+        "endereco": "Rua Tadano",
+        "jogo_alugado": ""
+    },
+    {
+        "nome": "Cássio",
+        "endereco": "Rua Fulano",
+        "jogo_alugado": "The Legend of Zelda Link's Awakening DX"
+    }
+]
